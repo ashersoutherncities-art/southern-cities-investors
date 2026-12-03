@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { advisoryPaths } from '@/lib/advisory-paths';
 import AddToCartButton from '@/components/AddToCartButton';
 import { addOnOffers, entryPaths, oneTimeOffers, recurringPlans, selfServeOffers } from '@/lib/service-data';
 
@@ -30,6 +31,29 @@ export default function Services() {
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 bg-white border-b border-navy/10">
+        <div className="site-shell">
+          <h2 className="text-3xl sm:text-4xl font-bold text-navy">Investment and development advisory</h2>
+          <div className="mt-8 grid gap-6 sm:grid-cols-2">
+            {advisoryPaths.map((path) => (
+              <article key={path.inquiry} className="rounded-2xl border border-navy/10 p-6">
+                <h3 className="text-xl font-bold text-navy">{path.title}</h3>
+                <p className="mt-3 text-navy/70">{path.description}</p>
+                <Link
+                  href={`/contact?service=${encodeURIComponent(path.inquiry)}#inquiry-form`}
+                  className="mt-5 inline-flex rounded-lg bg-navy px-5 py-3 font-semibold text-white hover:bg-navy/90"
+                >
+                  Request {path.inquiry}
+                </Link>
+              </article>
+            ))}
+          </div>
+          <Link href="/free-library" className="mt-8 inline-block font-semibold text-navy underline">
+            Explore free resources for new investors
+          </Link>
         </div>
       </section>
 

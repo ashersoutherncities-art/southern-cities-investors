@@ -1,9 +1,11 @@
 "use client";
 
-import { useState, FormEvent } from "react";
+import { useEffect, useState, FormEvent } from "react";
 import Link from "next/link";
+import { advisoryPaths } from "@/lib/advisory-paths";
 
 const inquiryTypes = [
+  ...advisoryPaths.map(({ inquiry }) => inquiry),
   "I want to sell a property",
   "I want to partner on a property",
   "I want to improve or reposition before selling",
@@ -29,6 +31,13 @@ export default function ContactPage() {
     experience: "",
     message: "",
   });
+
+  useEffect(() => {
+    const service = new URLSearchParams(window.location.search).get("service");
+    if (service && advisoryPaths.some(({ inquiry }) => inquiry === service)) {
+      setFormData((previous) => previous.inquiry ? previous : { ...previous, inquiry: service });
+    }
+  }, []);
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -108,7 +117,7 @@ export default function ContactPage() {
                   </p>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="space-y-6">
+                <form id="inquiry-form" onSubmit={handleSubmit} className="space-y-6">
                   <div className="rounded-2xl border border-orange/20 bg-orange/5 p-6">
                     <p className="text-sm font-semibold uppercase tracking-wide text-orange">Start the conversation</p>
                     <p className="mt-2 text-sm text-navy/70 leading-relaxed">
