@@ -56,6 +56,10 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/10 text-center">
+          <nav aria-label="Legal" className="mb-4 flex flex-wrap justify-center gap-5 text-sm">
+            <Link href="/privacy-policy" className="underline hover:text-orange">Privacy Policy</Link>
+            <Link href="/terms-and-conditions" className="underline hover:text-orange">Terms and Conditions</Link>
+          </nav>
           <p className="text-sm text-white/40">
             {new Date().getFullYear()} Southern Cities Investors. All rights
             reserved.
