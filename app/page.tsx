@@ -185,11 +185,14 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-20 sm:py-24 bg-white">
+      <section id="our-values" className="py-20 sm:py-24 bg-white">
         <div className="site-shell">
           <div className="max-w-4xl mb-12">
             <p className="text-orange font-semibold text-sm uppercase tracking-wider mb-4">Why Southern Cities is different</p>
             <h2 className="text-3xl sm:text-4xl font-bold text-navy">A more serious platform than a generic investor site or product store.</h2>
+            <p className="mt-4 text-lg text-navy/65 leading-relaxed">
+              A core value of Southern Cities Enterprises is to democratize access to wealth through real property. For us, that means making it easier for owners and investors to weigh their options, including what an owner can do with the property they already have. If neighboring owners choose to explore a shared opportunity, we start by comparing it with what each could do alone, with costs, risks, and tradeoffs on the table.
+            </p>
           </div>
 
           <div className="grid lg:grid-cols-3 gap-8">
