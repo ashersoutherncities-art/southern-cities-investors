@@ -1,33 +1,9 @@
 import Link from 'next/link';
 
 const primaryPaths = [
-  {
-    title: 'Sell Directly',
-    description:
-      'For owners who want a clean review of whether a direct sale makes sense now based on property condition, timeline, complexity, and goals.',
-    points: [
-      'Best for owners who want clarity, speed, and a straightforward path',
-      'Focused on as-is situations, inherited property, vacancy, distress, and nonperforming assets',
-    ],
-  },
-  {
-    title: 'Partner on the Property',
-    description:
-      'For owners and landholders who see upside in the asset but do not want to carry the entire execution burden alone.',
-    points: [
-      'Useful when the property has real upside but needs structure, capital, or operating support',
-      'Can fit land, transitional property, redevelopment scenarios, or more complex ownership goals',
-    ],
-  },
-  {
-    title: 'Improve or Reposition Before Sale',
-    description:
-      'For assets where cleaning up the scope, improving the property, or repositioning the opportunity may create a better outcome than selling immediately.',
-    points: [
-      'Useful when the current presentation or condition is suppressing value',
-      'Best when the right move depends on capital needs, market timing, and execution complexity',
-    ],
-  },
+  { title: 'Deal Analysis', description: 'Before you offer, see what is left after renovation, financing, holding and selling costs.', points: ['Send the address, asking price and exit plan.', 'Review the base case and what changes if the sale takes longer or rent comes in lower.'] },
+  { title: 'Construction Budget & Scope', description: 'Turn photos and a proposed renovation into a trade-by-trade planning budget.', points: ['Send photos, plans if available and the finish level.', 'Identify missing scope and decide whether you need preconstruction or bids.'] },
+  { title: 'Development Feasibility', description: 'Test a proposed use against site constraints, likely costs and potential revenue.', points: ['Send the parcel, intended use and decision deadline.', 'See what needs local verification before committing to design, financing or development management.'] },
 ];
 
 const audiences = [
@@ -90,10 +66,10 @@ export default function Home() {
             <div className="max-w-4xl">
               <p className="text-orange font-semibold text-sm uppercase tracking-wider mb-4">Southern Cities Investors</p>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight">
-                Not every property should be sold the same way.
+                Does this deal work at your price?
               </h1>
               <p className="mt-6 text-lg sm:text-xl text-white/72 leading-relaxed max-w-3xl">
-                Southern Cities Investors helps owners, landowners, investors, wholesalers, agents, and operators determine whether a property should be sold directly, partnered on, improved before sale, submitted as a deal, or reviewed as an investment opportunity.
+                We review deals, construction budgets and development plans nationwide. Send the property, the decision you need to make and your deadline. We confirm scope, fee and timing before work begins.
               </p>
               <div className="mt-10 flex flex-col sm:flex-row sm:flex-wrap gap-4">
                 <Link href="/property-owners" className="inline-flex items-center justify-center px-8 py-3.5 bg-orange hover:bg-orange-dark text-white font-semibold rounded-lg transition-colors">
@@ -103,7 +79,7 @@ export default function Home() {
                   Submit a Deal
                 </Link>
                 <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3.5 border border-white/20 hover:border-white/40 text-white font-semibold rounded-lg transition-colors">
-                  Apply for Investor Support
+                  Request a Project Review
                 </Link>
               </div>
             </div>
@@ -131,9 +107,9 @@ export default function Home() {
         <div className="site-shell">
           <div className="max-w-4xl mb-12">
             <p className="text-orange font-semibold text-sm uppercase tracking-wider mb-4">Choose the right path</p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-navy">Three front-end paths, one serious evaluation process.</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-navy">What do you need to decide?</h2>
             <p className="mt-4 text-lg text-navy/60">
-              The site is built to separate visitors cleanly, so owners, landowners, deal sources, and investors do not all get pushed through the same message.
+              Choose a review below or contact us directly for a larger project. Local licensing and availability determine who can perform on-site work.
             </p>
           </div>
 
@@ -189,7 +165,7 @@ export default function Home() {
         <div className="site-shell">
           <div className="max-w-4xl mb-12">
             <p className="text-orange font-semibold text-sm uppercase tracking-wider mb-4">Why Southern Cities is different</p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-navy">A more serious platform than a generic investor site or product store.</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-navy">How we evaluate a property.</h2>
             <p className="mt-4 text-lg text-navy/65 leading-relaxed">
               A core value of Southern Cities Enterprises is to democratize access to wealth through real property. For us, that means making it easier for owners and investors to weigh their options, including what an owner can do with the property they already have. If neighboring owners choose to explore a shared opportunity, we start by comparing it with what each could do alone, with costs, risks, and tradeoffs on the table.
             </p>
@@ -243,7 +219,7 @@ export default function Home() {
               Submit a Deal
             </Link>
             <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3.5 border border-white/20 hover:border-white/40 text-white font-semibold rounded-lg transition-colors">
-              Apply for Investor Support
+              Request a Project Review
             </Link>
           </div>
         </div>
